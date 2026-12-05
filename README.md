@@ -4,7 +4,7 @@ My-bot is a voice assistant that I run on my own computer. I speak into the micr
 
 All the models run locally. After the first download, my voice and chats stay on my machine.
 
-![My-bot ready to listen](docs/images/01-ready.png)
+![My-bot ready to listen](docs/images/02-voice-chat.png)
 
 ## Contents
 
@@ -44,7 +44,7 @@ I also wanted to see every step myself: hearing, writing, thinking and speaking.
 
 I told it my name, and it appeared under Memory on the right. This screen also shows a problem I hit: small sounds were written as "Oh", "Ay" and "He", and the bot answered each one.
 
-![Voice chat with the speed panel](docs/images/02-voice-chat.png)
+![Voice chat with the speed panel](docs/images/06-700ms.png)
 
 ### Memory
 
