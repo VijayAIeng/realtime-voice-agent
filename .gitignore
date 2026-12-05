@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+/models/
+data/
+.pytest_cache/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/AGENTS.md
+frontend/tsconfig.tsbuildinfo
