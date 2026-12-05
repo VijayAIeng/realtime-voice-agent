@@ -368,6 +368,4 @@ I have not measured these settings yet. I change one at a time and run the speed
 
 * [Architecture](docs/ARCHITECTURE.md)
 * [Testing](docs/TESTING.md)
-* [How the code is arranged](docs/CODE_GUIDE.md)
 
-I used an AI coding assistant while building this project.
